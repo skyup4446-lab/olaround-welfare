@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>올라운드 복지관 사이트</title><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-primary": "#ffb4a2", "secondary-fixed-dim": "#6bd8cb", "secondary-container": "#86f2e4", "on-primary-fixed": "#3d0700", "primary-container": "#d04321", "error": "#ba1a1a", "on-secondary-fixed": "#00201d", "surface-container-lowest": "#ffffff", "surface-bright": "#fff8f5", "on-error": "#ffffff", "on-primary-container": "#fffbff", "on-secondary-fixed-variant": "#005049", "surface-container-highest": "#eae1da", "on-surface-variant": "#5a413b", "surface": "#fff8f5", "on-secondary": "#ffffff", "on-background": "#1f1b17", "on-primary-fixed-variant": "#8a1c00", "error-container": "#ffdad6", "on-tertiary": "#ffffff", "primary-fixed-dim": "#ffb4a2", "on-tertiary-fixed-variant": "#653e00", "outline-variant": "#e2bfb7", "on-secondary-container": "#006f66", "surface-container-low": "#fcf2eb", "background": "#fff8f5", "surface-dim": "#e2d8d2", "inverse-on-surface": "#f9efe8", "surface-container-high": "#f0e6e0", "tertiary-fixed": "#ffddb8", "outline": "#8e7069", "tertiary-fixed-dim": "#ffb95f", "primary": "#ad2b09", "inverse-surface": "#342f2b", "on-error-container": "#93000a", "secondary-fixed": "#89f5e7", "primary-fixed": "#ffdad2", "tertiary": "#825100", "surface-tint": "#b12d0b", "secondary": "#006a61", "on-primary": "#ffffff", "on-tertiary-fixed": "#2a1700", "surface-variant": "#eae1da", "on-surface": "#1f1b17", "surface-container": "#f6ece6", "on-tertiary-container": "#fffbff", "tertiary-container": "#a36700" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-tablet": "2rem", "gutter-desktop": "1.5rem", "space-xl": "2.25rem", "margin-desktop": "3rem", "space-lg": "1.5rem", "space-xs": "0.375rem", "space-md": "1rem", "space-sm": "0.625rem", "gutter": "1rem", "margin": "1rem" }, "fontFamily": { "display-lg-mobile": [ "Noto Sans" ], "label-sm": [ "Noto Sans" ], "label-lg": [ "Noto Sans" ], "headline-md": [ "Noto Sans" ], "body-xl": [ "Noto Sans" ], "headline-sm": [ "Noto Sans" ], "body-md": [ "Noto Sans" ], "headline-lg-mobile": [ "Noto Sans" ], "label-md": [ "Noto Sans" ], "body-lg": [ "Noto Sans" ], "headline-lg": [ "Noto Sans" ], "display-lg": [ "Noto Sans" ], "headline-md-mobile": [ "Noto Sans" ] }, "fontSize": { "display-lg-mobile": [ "2rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "label-sm": [ "0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.01em", "fontWeight": "600" } ], "label-lg": [ "1.125rem", { "lineHeight": "1.5rem", "letterSpacing": "0", "fontWeight": "600" } ], "headline-md": [ "1.75rem", { "lineHeight": "2.375rem", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "body-xl": [ "1.25rem", { "lineHeight": "1.875rem", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "headline-sm": [ "1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-md": [ "1rem", { "lineHeight": "1.625rem", "letterSpacing": "0", "fontWeight": "400" } ], "headline-lg-mobile": [ "1.625rem", { "lineHeight": "2.25rem", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "label-md": [ "1rem", { "lineHeight": "1.375rem", "letterSpacing": "0", "fontWeight": "600" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "headline-lg": [ "2.25rem", { "lineHeight": "3rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "display-lg": [ "3rem", { "lineHeight": "3.75rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-md-mobile": [ "1.375rem", { "lineHeight": "1.875rem", "letterSpacing": "-0.01em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1360px] mx-auto px-margin-desktop flex items-center justify-between gap-gutter-desktop"><div class="flex items-center gap-space-lg flex-shrink-0"><a class="flex items-center gap-space-xs" data-path="explore-centers" href="home.html"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[24px]">volunteer_activism</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-tight tracking-tight">올라운드</span><span class="text-[10px] font-semibold text-secondary tracking-wider uppercase">All-Round Welfare</span></div></a><div class="hidden xl:flex items-center gap-space-xs bg-surface-container-high py-space-xs px-space-sm rounded-full text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-primary">location_on</span><span class="font-label-sm text-label-sm text-on-surface font-medium">서울시 강남구 역삼1동</span><button class="ml-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm hover:bg-primary hover:text-on-primary transition-colors flex items-center gap-0.5" type="button">반경 3km <span class="material-symbols-outlined text-[14px]">expand_more</span></button></div></div><div class="flex-1 max-w-md hidden lg:block"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-outline text-[20px]">search</span><input class="w-full h-11 pl-10 pr-10 bg-surface-container-lowest rounded-full font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" placeholder="복지관명, 맞춤 강좌, 체육 시설을 검색하세요" type="text"/><button class="absolute right-2.5 text-outline hover:text-primary" type="button"><span class="material-symbols-outlined text-[20px]">tune</span></button></div></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-label-md font-bold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="explore-centers" href="home.html">홈·복지관 탐색</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="program-directory" href="program.html">프로그램 신청</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="facility-rental" href="center.html">시설 안내 및 대관</a><a aria-current="page" class="transition-colors py-1 text-primary font-label-md font-bold" data-path="community-reviews" href="reviews.html">생생 이용 후기</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="welfare-news" href="#">복지 혜택/소식</a></nav><div class="flex items-center gap-space-sm flex-shrink-0"><button class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors relative" title="알림" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary"></span></button><a class="hidden sm:inline-flex items-center px-3 py-1.5 rounded-lg bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface font-label-sm text-label-sm transition-colors" data-path="institution-portal" href="#">기관·복지사 전용</a><a class="flex items-center gap-2 pl-2" data-path="my-welfare-page" href="#"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></a></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-200px)]"><div class="flex flex-col w-full">
+<!-- Top Hero & Stats Banner -->
+<section class="w-full bg-gradient-to-b from-surface-container-low to-surface py-space-xl">
+<div class="max-w-[1360px] mx-auto px-margin-desktop">
+<!-- Breadcrumb & Status Pill -->
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>홈</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>커뮤니티</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-bold">생생 이용 후기 및 질문마당</span>
+</div>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container/40 text-on-secondary-container rounded-full font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span>100% 동네 실명 인증 주민 리뷰 연계 시스템</span>
+</div>
+</div>
+<!-- Main Headline Block with Asymmetric Accents -->
+<div class="grid grid-cols-12 gap-gutter-desktop items-end mb-space-lg">
+<div class="col-span-8 space-y-space-xs">
+<span class="text-secondary font-label-md text-label-md font-bold tracking-wider uppercase flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+            Neighborhood Voices &amp; Trust
+          </span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight leading-snug">
+            우리 동네 이웃이 들려주는<br/>
+<span class="text-primary font-extrabold underline decoration-outline-variant/50 decoration-wavy underline-offset-8">따뜻하고 솔직한</span> 복지관 이용 후기
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl pt-1">
+            강좌 수강생 어르신부터 학부모, 복지관 청년 봉사단까지. 직접 경험한 소중한 하루를 투명하게 공유합니다.
+          </p>
+</div>
+<div class="col-span-4 flex justify-end">
+<button class="group relative px-6 py-4 rounded-xl bg-primary hover:bg-primary-container text-on-primary transition-all duration-300 shadow-md hover:shadow-xl flex items-center gap-3" type="button">
+<div class="w-10 h-10 rounded-lg bg-on-primary/15 flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[24px]">rate_review</span>
+</div>
+<div class="text-left">
+<span class="block font-label-sm text-label-sm text-primary-fixed">이웃과 경험 나누기</span>
+<span class="block font-label-lg text-label-lg font-bold">솔직 후기 쓰고 500P 받기</span>
+</div>
+<span class="material-symbols-outlined text-[20px] ml-1 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Stats Dashboard Bento Grid -->
+<div class="grid grid-cols-12 gap-gutter-desktop">
+<!-- Left: Overall Rating Card -->
+<div class="col-span-4 bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">종합 만족도 평점</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">최근 3개월</span>
+</div>
+<div class="flex items-baseline gap-3 my-2">
+<span class="font-display-lg text-display-lg text-primary font-black tracking-tighter">4.8</span>
+<div class="flex flex-col">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">총 342명의 검증된 평가</span>
+</div>
+</div>
+<!-- Inline Bar Chart for Rating Distribution -->
+<div class="space-y-2 pt-2">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-8 text-right font-medium">5점</span>
+<div class="flex-1 h-2.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 86%;"></div>
+</div>
+<span class="w-10 text-right font-bold text-on-surface">86%</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-8 text-right font-medium">4점</span>
+<div class="flex-1 h-2.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 10%;"></div>
+</div>
+<span class="w-10 text-right font-bold text-on-surface">10%</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-8 text-right font-medium">3점</span>
+<div class="flex-1 h-2.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-outline-variant rounded-full" style="width: 3%;"></div>
+</div>
+<span class="w-10 text-right font-bold text-on-surface">3%</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-8 text-right font-medium">2점 이하</span>
+<div class="flex-1 h-2.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-surface-container-highest rounded-full" style="width: 1%;"></div>
+</div>
+<span class="w-10 text-right font-bold text-on-surface">1%</span>
+</div>
+</div>
+</div>
+<!-- Right: Neighbor Praises (4 Badges Grid) -->
+<div class="col-span-8 bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-xs">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">이웃들이 가장 칭찬한 점 4가지</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">다녀가신 주민분들이 키워드로 직접 선택한 올라운드 복지관의 강점입니다.</p>
+</div>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-secondary font-bold">
+<span class="material-symbols-outlined text-[18px]">verified</span> 키워드 투표 집계
+            </span>
+</div>
+<div class="grid grid-cols-2 gap-space-md pt-space-xs">
+<div class="p-space-md bg-surface-container-low rounded-xl flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">sentiment_satisfied</span>
+</div>
+<div>
+<span class="block font-label-md text-label-md text-on-surface font-bold">강사님이 친절해요</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">눈높이 맞춤 배려 및 지도</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-black">94%</span>
+<span class="block text-[11px] text-outline">321명 응답</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-xl flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[26px]">sanitizer</span>
+</div>
+<div>
+<span class="block font-label-md text-label-md text-on-surface font-bold">쾌적하고 안전한 시설</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">무장애 승강기 &amp; 공기정화</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-secondary font-black">91%</span>
+<span class="block text-[11px] text-outline">310명 응답</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-xl flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[26px]">directions_bus</span>
+</div>
+<div>
+<span class="block font-label-md text-label-md text-on-surface font-bold">셔틀버스 만족</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">정확한 배차 &amp; 안전 승하차</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-tertiary font-black">88%</span>
+<span class="block text-[11px] text-outline">301명 응답</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-xl flex items-center justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-sm">
+<div class="w-11 h-11 rounded-lg bg-primary-fixed-dim/40 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[26px]">favorite</span>
+</div>
+<div>
+<span class="block font-label-md text-label-md text-on-surface font-bold">따뜻하고 정겨운 분위기</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">복지사 선생님들의 환대</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-primary font-black">86%</span>
+<span class="block text-[11px] text-outline">294명 응답</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Photo Highlight Strip (4 Column Grid) -->
+<section class="w-full py-space-lg bg-surface">
+<div class="max-w-[1360px] mx-auto px-margin-desktop">
+<div class="flex items-end justify-between mb-space-md">
+<div>
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Photo Memories</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">실시간 포토 후기 갤러리</h2>
+</div>
+<button class="font-label-md text-label-md text-secondary hover:text-on-secondary-fixed-variant font-bold flex items-center gap-1" type="button">
+          사진 후기만 모아보기 (총 98장) <span class="material-symbols-outlined text-[18px]">photo_library</span>
+</button>
+</div>
+<div class="grid grid-cols-4 gap-gutter-desktop">
+<!-- Photo Card 1: 스마트폰 반 실습 -->
+<article class="group relative rounded-2xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative h-56 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A brightly lit Korean welfare center classroom where elderly students are smiling warmly, practicing smartphone applications on modern tablets with a helpful instructor guiding an elderly grandmother in an ivory knitted cardigan, candid documentary style, warm natural daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiXA1zCuaRJV6eHWJ8dPrEBhDU1ISjcZGRff_T5Gbd5jFe8-l2QMx2d1WVINdzbDCWO_PFqXkiYu6ahggY_hQ3ewG4_cfxqDkxYe6kdvUOCu3xfunoc7SIFqBA3XWmnvt86nLEheT1EZreDU5HqVUhPm-QyLPHUcaI2UzNAgX83ClnfucGFaBwTgSInLFcXtMi63wFOvm0f9pRx7n3gDt7qhwfIlhyKNEQU5TEJbc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-primary font-label-sm text-label-sm font-bold shadow-xs">
+              어르신 디지털 배움터
+            </span>
+</div>
+<div class="p-space-md space-y-1">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold line-clamp-1">스마트폰 기초반 3기 수료식</h4>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">"카카오톡 사진 전송부터 버스 앱 확인까지 혼자서 척척 해냈어요. 너무 기쁩니다!"</p>
+<div class="pt-2 flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span class="font-medium text-on-surface">박*순 님 (70세)</span>
+<span>2일 전</span>
+</div>
+</div>
+</article>
+<!-- Photo Card 2: 실버 체조 교실 -->
+<article class="group relative rounded-2xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative h-56 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An energetic group exercise studio inside a modern Korean community welfare center with large wooden floors and mirrors, elderly participants in comfortable light coral sportswear stretching with colorful resistance bands, smiling instructors demonstrating healthy posture, uplifting atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6UZ6wHVQIaUFD-mIY8NlU7cn1buAe-SYiZvjaLJzq7qWLzTUrVdCczeEnqfm3pr1-YFuYyG5tYgK_un6senY6fqCf10bIcTWu5dLESpL5eKXdxQGM6kfTBLDAYxJtKuENW_0PQ6RAGR3Sc8bWm_EBt3_ipNLcAsAS9oOwug69SnAtK0MVkb4cBmrBiU5oehwm99eP-Z2BNZgsaHa4MgwHJz2ZqCT1325PcsZuhIA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-secondary font-label-sm text-label-sm font-bold shadow-xs">
+              실버 라인댄스 &amp; 건강체조
+            </span>
+</div>
+<div class="p-space-md space-y-1">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold line-clamp-1">매주 화·목 아침 활력 교실</h4>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">"무릎이 쑤시던 어머니께서 셔틀 타고 매주 체조 가시는 날만 손꼽아 기다리십니다."</p>
+<div class="pt-2 flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span class="font-medium text-on-surface">김*연 님 (보호자)</span>
+<span>3일 전</span>
+</div>
+</div>
+</article>
+<!-- Photo Card 3: 경로식당 점심 나눔 -->
+<article class="group relative rounded-2xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative h-56 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean, hygienic Korean community center cafeteria dining hall with warm wooden tables, serving healthy balanced meals with steaming brown rice, savory seaweed soup, grilled fish, fresh kimchi, and colorful side dishes, happy elderly residents dining together peacefully" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgP1-n6g0DS2q07oXauSvHenYKZ4sbE3oZ97Hh1kHza6hIPNUK7N-sgU4LIKuFs5_fz8f1shkPxxPUQYRtWUG31QKzJGvRy7DbyZnri3ScWJmzJYXdGVylbLxJT68fH9QFIaIKA53q1O_1oQT09-CrkE0S1ssLBU7q5U-tbjQX5UB_sGH2kjUBnk02SMYwwkPz6dnk25OFZEIQu-EPxfN4GKkb_fmflYxQ1VffHpw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-tertiary font-label-sm text-label-sm font-bold shadow-xs">
+              행복 나눔 경로식당
+            </span>
+</div>
+<div class="p-space-md space-y-1">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold line-clamp-1">영양 만점 든든한 점심 밥상</h4>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">"간이 세지 않고 영양 균형이 훌륭해요. 식사 도우미 선생님들도 참 고맙습니다."</p>
+<div class="pt-2 flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span class="font-medium text-on-surface">최*철 님 (74세)</span>
+<span>5일 전</span>
+</div>
+</div>
+</article>
+<!-- Photo Card 4: 동아리 서예 교실 -->
+<article class="group relative rounded-2xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative h-56 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A serene traditional art classroom in a Korean civic cultural center, senior citizens holding fine Korean calligraphy brushes writing elegant Hangul characters on delicate white hanji paper, quiet contemplative setting with ink stone, paper weights, soft indoor ambient light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCL2Rk93VIG6YW0xtazapZrEfgghVaY_Gap4xS0IchX80GpdDqzI7LxddzJty3THch63X5sjbTNdi9Tuki7lNI61xyzWM-jetSTzj8RMGiPbDC6MYONZ027IG_DmtHtIWbSQGyujuhyoDTKjTPUYMCy2OJPipymqGDA3ZeDC2Ydekk3KvxscNBykTzl66nvPefhF5PUv0ljRmeDmoiSCBC9uaynWy-RiI9_ptne1A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface-variant font-label-sm text-label-sm font-bold shadow-xs">
+              먹향 품은 서예 동아리
+            </span>
+</div>
+<div class="p-space-md space-y-1">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold line-clamp-1">은빛 먹빛 가을 작품전 준비</h4>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">"마음을 정갈하게 닦는 최고의 시간. 복지관 3층 다목적실 채광이 아주 좋습니다."</p>
+<div class="pt-2 flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span class="font-medium text-on-surface">정*화 님 (68세)</span>
+<span>1주일 전</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 2-Column Split Content Section (Feed 65% + Community/Q&A Sidebar 35%) -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-[1360px] mx-auto px-margin-desktop">
+<div class="grid grid-cols-12 gap-gutter-desktop">
+<!-- Left: Filter & Detailed Reviews (65% -> 8 columns approx) -->
+<main class="col-span-12 lg:col-span-8 space-y-space-md">
+<!-- Filter Tabs & Sort Controls Bar -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm space-y-space-sm">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<!-- Category Tabs with Counts -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1" id="reviewFilterTabs">
+<button class="filter-tab px-4 py-2 rounded-full bg-on-background text-on-primary font-label-sm text-label-sm font-bold transition-all shadow-xs" type="button">
+                  전체 보기 (342)
+                </button>
+<button class="filter-tab px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest font-label-sm text-label-sm font-medium transition-all" type="button">
+                  복지관 시설 후기 (128)
+                </button>
+<button class="filter-tab px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest font-label-sm text-label-sm font-medium transition-all" type="button">
+                  프로그램·강좌 후기 (184)
+                </button>
+<button class="filter-tab px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest font-label-sm text-label-sm font-medium transition-all" type="button">
+                  셔틀버스 후기 (30)
+                </button>
+</div>
+<!-- Sorting Dropdown / Buttons -->
+<div class="flex items-center gap-1 bg-surface-container-high p-1 rounded-xl font-label-sm text-label-sm">
+<button class="px-2.5 py-1 rounded-lg bg-surface-container-lowest text-primary font-bold shadow-xs" type="button">추천순</button>
+<button class="px-2.5 py-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors" type="button">최신순</button>
+<button class="px-2.5 py-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors" type="button">높은평점순</button>
+</div>
+</div>
+<!-- Mini Secondary Search & Senior Large Font Toggle -->
+<div class="flex items-center justify-between pt-2 border-t-0 bg-surface-container-low px-space-md py-space-xs rounded-xl">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">verified_user</span>
+<span>실제 복지관 등록 확인된 수강생 및 가족 보호자의 후기만 노출됩니다.</span>
+</div>
+<button class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary hover:underline font-bold" id="toggleSeniorFontSize" type="button">
+<span class="material-symbols-outlined text-[16px]">format_size</span> 어르신 큰 글씨 모드
+              </button>
+</div>
+</div>
+<!-- Review Feed List -->
+<div class="space-y-space-md" id="reviewFeedContainer">
+<!-- Detailed Review Card 1: 박옥순 님 -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow">
+<!-- Header Profile & Badge -->
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-headline-sm text-headline-sm font-bold">
+                    옥
+                  </div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">박옥순 님</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant font-label-sm text-[12px] font-semibold">
+<span class="material-symbols-outlined text-[14px]">school</span> 수강생 인증완료
+                      </span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">역삼1동 거주 (70세)</span>
+</div>
+<div class="flex items-center gap-2 mt-0.5">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">2025.02.14 수강 완료</span>
+</div>
+</div>
+</div>
+<div class="px-3 py-1 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">
+                  수강 강좌: <strong class="text-on-surface">시니어 스마트폰 생활 정복반</strong>
+</div>
+</div>
+<!-- Content Body -->
+<div class="mt-space-md space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+                  "자식들한테 묻기 미안했던 휴대전화, 이제는 손주와 영상통화도 척척 합니다"
+                </h3>
+<p class="review-body-text font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                  처음에는 복지관 들어서는 것도 쑥스럽고 나이 들어 기계 배우는 게 겁이 났습니다. 그런데 복지관 2층 디지털 배움터 윤서진 강사님께서 세 번, 네 번 물어봐도 환하게 웃으시며 손을 짚어 알려주셨어요. 큰 글씨 교재도 복지관에서 무료로 나눠주고 실습도 꼼꼼했습니다. 이제 동사무소 안 가고 핸드폰으로 등본 떼는 법도 알게 되어 제 자신이 참 자랑스럽습니다. 경로식당도 아주 정갈해요.
+                </p>
+<!-- Attached Photos -->
+<div class="grid grid-cols-3 gap-3 pt-2">
+<div class="relative h-32 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-alt="An elderly Korean woman holding up a completed certificate in a community center classroom with a proud joyful expression, sunlight through big windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyJVQMNVI3uM-WC4c8EtcZ_CTVwIl1h536P4iJpxyDQKVbzGKLKDVxJf2JMUPaXp9K6P9Gji50x45ErSunV7oMv_01oYneipwMJZANCxdsa-HCg1OClQhiDwYf4bMpn91Ji5h1h1deFGwDjM0641qcZGGAFk2iHBlkipwPVuR8xf3BmRSdAmd-EXc2oTCBBPdDiJTbS0tcdQG500Cj0ELoU7oDeGfgGpYpMmT9bP0"/>
+</div>
+<div class="relative h-32 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-alt="A smartphone screen displaying large Korean font KakaoTalk and welfare public service app icons, resting on a clean wooden desk with a notebook and colorful pen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-ssIWyDUrKEd73XyGpi4FpywTmbPx1Df-5whiNhCFk8F2cky8obUKGbvYzGeb5HeEs1YdoD8OXDwkLXecfowTp72_ilDU90UdwqDw53B5oInePEy4t0w79K5-YGkWv7ZE_v7n28zx70RbODndBCd-1pVV-_k1jTdFA_bzQn6sdlIjxbMz5eOC1PYNZzHzlntVM5ezzXfyyzQPJRSDYypyvN7iaoyAoBHWRYsXWZs"/>
+</div>
+<div class="relative h-32 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-alt="A well-organized classroom with senior citizens comfortably chatting and reviewing training booklets, cozy warm interior design with mint and cream accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc7Qpqh308_vulRiY4cKumxdNiK4B9-FE2OpwACiaJdPzysT2zRzdazwXyvNcouRcQo78MV_89DByu36ZOufgloEGkZZodpYHiXX0efBvb1Yc8IbXqjTyShpfjmtc0kozvgMIcN-RYc-3LH03dUA0vl7wxzbfCG5bM-7JhFFe-b12L015sifZxpyki6TCkADdjlrBxXNvLs4EcqxWqFbpdPvvNBX4gvXX8Re5twx8"/>
+</div>
+</div>
+<!-- Praise Tags Assigned by User -->
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> 강사님이 눈높이에 맞춰 설명해요
+                  </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> 교재 글씨가 크고 보기 편해요
+                  </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> 시설이 깨끗하고 쾌적해요
+                  </span>
+</div>
+</div>
+<!-- Footer Actions (Helpful Button, Comments Count, Share) -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low px-space-md py-space-xs rounded-xl">
+<div class="flex items-center gap-space-sm">
+<button class="helpful-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface hover:text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">thumb_up</span>
+<span>도움돼요</span>
+<strong class="helpful-count text-primary">34</strong>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[18px]">chat_bubble_outline</span>
+<span>이웃 댓글 <strong>5</strong></span>
+</button>
+</div>
+<button class="text-outline hover:text-on-surface text-label-sm font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">share</span> 공유하기
+                </button>
+</div>
+</article>
+<!-- Detailed Review Card 2: 김서연 님 (보호자 인증) -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow">
+<!-- Header Profile & Badge -->
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary font-headline-sm text-headline-sm font-bold">
+                    서
+                  </div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">김서연 님</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-fixed/70 text-on-secondary-fixed-variant font-label-sm text-[12px] font-semibold">
+<span class="material-symbols-outlined text-[14px]">family_restroom</span> 가족·보호자 인증
+                      </span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">도곡2동 (42세 워킹맘)</span>
+</div>
+<div class="flex items-center gap-2 mt-0.5">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">2025.02.10 상시 이용</span>
+</div>
+</div>
+</div>
+<div class="px-3 py-1 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">
+                  이용 시설: <strong class="text-on-surface">실버 체조 및 2호 셔틀버스 노선</strong>
+</div>
+</div>
+<!-- Content Body -->
+<div class="mt-space-md space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+                  "셔틀 기사님의 세심한 안전 손길과 친절함 덕분에 출근길 걱정을 덜었습니다"
+                </h3>
+<p class="review-body-text font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                  시어머님께서 거동이 약간 불편하신데, 복지관 2호차(도곡·대치 코스) 운전해주시는 김 기사님께서 승하차 때마다 발판을 챙겨주시고 부축까지 늘 도와주십니다. 복지관 1층 안내데스크에 계신 복지사 선생님들도 입구에서 밝게 인사해주셔서 어머님 표정이 요즘 눈에 띄게 밝아지셨어요. 복지관 덕분에 어르신 우울감도 많이 해소되고 가족 전체에 평화가 찾아왔습니다.
+                </p>
+<!-- Praise Tags -->
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-secondary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">directions_bus</span> 셔틀버스 승하차 보조가 안전해요
+                  </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">support_agent</span> 데스크 직원분들이 매우 친절해요
+                  </span>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low px-space-md py-space-xs rounded-xl">
+<div class="flex items-center gap-space-sm">
+<button class="helpful-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface hover:text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">thumb_up</span>
+<span>도움돼요</span>
+<strong class="helpful-count text-primary">28</strong>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[18px]">chat_bubble_outline</span>
+<span>이웃 댓글 <strong>2</strong></span>
+</button>
+</div>
+<button class="text-outline hover:text-on-surface text-label-sm font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">share</span> 공유하기
+                </button>
+</div>
+</article>
+<!-- Detailed Review Card 3: 이민우 님 (대학생 봉사단) -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow">
+<!-- Header Profile & Badge -->
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary font-headline-sm text-headline-sm font-bold">
+                    민
+                  </div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">이민우 님</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-[12px] font-semibold">
+<span class="material-symbols-outlined text-[14px]">volunteer_activism</span> 청년 서포터즈 인증
+                      </span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">강남 청년 멘토링 봉사단 (24세)</span>
+</div>
+<div class="flex items-center gap-2 mt-0.5">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">2025.01.28 봉사 활동</span>
+</div>
+</div>
+</div>
+<div class="px-3 py-1 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">
+                  활동 분야: <strong class="text-on-surface">초등 방과후 돌봄교실 코딩 멘토링</strong>
+</div>
+</div>
+<!-- Content Body -->
+<div class="mt-space-md space-y-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-snug">
+                  "봉사자들을 존중해주는 체계적인 환경과 깨끗한 다목적 학습실"
+                </h3>
+<p class="review-body-text font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                  지역아동센터 및 맞벌이 부모님 자녀들을 위한 주말 레고 코딩 멘토링 봉사를 6개월째 진행하고 있습니다. 사회복지사 선생님들께서 자원봉사자 오리엔테이션과 비상연락망을 완벽하게 갖춰두셔서 안전사고 걱정 없이 아이들과 몰입할 수 있었어요. 아이들 간식도 유기농으로 살뜰히 챙겨주시고 빔프로젝터 장비 상태도 최신입니다. 동네 청년들에게 강력 추천합니다.
+                </p>
+<!-- Attached Photos -->
+<div class="grid grid-cols-2 gap-3 pt-2">
+<div class="relative h-28 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-alt="A college mentor student guiding a young elementary school boy building a robotic kit inside a modern, colorful youth community workshop, encouraging smiles, soft natural studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO6uP7c7M-l7tz-wcXwqPBFgedjgao3f9o_VDQ8PZujkatD0dI9nsOBWP3Wg7nlmNGidUJszWm-q3zCQlCtCCeTcdmZZ17HIt8eF1cGFlZcBloqN1q7itLqzMCkJqMJrCu5t91C4v7t-LhqT728uTzvnsIYRS0GYwqKRPd_SajkYzWPs4jlTNJ765ThFKR5wkTCLZrqI_ABjyThBmgyTCsY16KxcQo5Yj4QXBM8s8"/>
+</div>
+<div class="relative h-28 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" data-alt="Young Korean volunteers standing together in front of a community welfare center reception board holding mentorship certificates with bright cheerful smiles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyhm-3ohAqDr2nCwgHdhYeuPB-IgLrhqw5tYSEuYsQBMTUi0lVI-MP9D8UOpFGNIGTZ5Xv6HNm8q9iJS4_mClio70W6_4ZFzKv30jppcZcNuZPTf_-8vS3eYprcM_d27LXJgOwTHUI8WWcIhqT70O3HFLwK5RzMWTbxpeHy9bllfwBCaOGdfhT572lxQQqqpSvpEQLNOPXK1IWaq-QADQNj61TlVRLP8Z4gv4BVsI"/>
+</div>
+</div>
+<!-- Praise Tags -->
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">groups</span> 봉사자를 존중하는 복지관
+                  </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">videocam</span> 멀티미디어 교육시설 우수
+                  </span>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between border-t-0 bg-surface-container-low px-space-md py-space-xs rounded-xl">
+<div class="flex items-center gap-space-sm">
+<button class="helpful-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest hover:bg-primary-fixed text-on-surface hover:text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">thumb_up</span>
+<span>도움돼요</span>
+<strong class="helpful-count text-primary">19</strong>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-[18px]">chat_bubble_outline</span>
+<span>이웃 댓글 <strong>1</strong></span>
+</button>
+</div>
+<button class="text-outline hover:text-on-surface text-label-sm font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">share</span> 공유하기
+                </button>
+</div>
+</article>
+</div>
+<!-- Bottom Pagination / Load More -->
+<div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md bg-surface-container-lowest p-space-md rounded-2xl shadow-sm">
+<span class="font-body-md text-body-md text-on-surface-variant">
+              총 <strong>342건</strong> 중 <strong>1 ~ 3건</strong> 표시 중
+            </span>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-outline hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-xl bg-primary text-on-primary font-bold shadow-xs" type="button">1</button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-medium" type="button">2</button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-medium" type="button">3</button>
+<span class="px-2 text-outline">...</span>
+<button class="w-10 h-10 rounded-xl bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-medium" type="button">35</button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+<button class="px-4 py-2 rounded-xl bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold hover:opacity-90 transition-opacity" type="button">
+              더 많은 후기 불러오기
+            </button>
+</div>
+</main>
+<!-- Right: Community & Q&A Sidebar Widget (35% -> 4 columns approx) -->
+<aside class="col-span-12 lg:col-span-4 space-y-space-lg">
+<!-- Senior Voice/Quick Inquire Floating Sticky Widget -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm space-y-space-md border-0">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">복지 상담 &amp; 헬프데스크</h3>
+</div>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              글 작성이 번거로우신 어르신께서는 전화 한 통으로 복지 강좌 문의 및 대관 상담을 받으실 수 있습니다.
+            </p>
+<a class="w-full py-3.5 px-4 rounded-xl bg-surface-container-high hover:bg-surface-container-highest text-primary font-headline-sm text-headline-sm font-bold flex items-center justify-center gap-2 transition-all" href="tel:15770000">
+<span class="material-symbols-outlined text-[24px]">call</span>
+<span>1577-0000 직통 연결</span>
+</a>
+</div>
+<!-- Real-Time Q&A Accordion with Certified Staff Answers -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between pb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[24px]">live_help</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">궁금한 점을 묻고 답해요</h3>
+</div>
+<button class="text-primary font-label-sm text-label-sm font-bold hover:underline" type="button">
+                질문하기
+              </button>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              복지관 이용 전 가장 자주 묻는 질문에 전문 복지사와 실무자가 공인 답변을 등록했습니다.
+            </p>
+<!-- Accordion Items -->
+<div class="space-y-space-xs" id="qaAccordion">
+<!-- Q&A Item 1 (Open by default) -->
+<div class="qa-item rounded-xl bg-surface-container-low overflow-hidden transition-all">
+<button class="qa-toggle w-full p-space-md text-left flex items-start justify-between gap-2" type="button">
+<div class="flex items-start gap-2">
+<span class="w-6 h-6 rounded-md bg-primary text-on-primary font-bold text-center text-[13px] leading-6 flex-shrink-0">Q</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">경로식당 점심 배식 시간과 이용 대상 기준이 어떻게 되나요?</span>
+</div>
+<span class="material-symbols-outlined qa-icon text-on-surface-variant transition-transform duration-300">expand_less</span>
+</button>
+<div class="qa-content px-space-md pb-space-md pt-0 text-on-surface-variant space-y-2">
+<div class="p-3 rounded-lg bg-surface-container-lowest space-y-1.5">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[11px] font-bold">
+<span class="material-symbols-outlined text-[13px]">verified</span> 수석 영양사 공인 답변
+                      </span>
+<span class="text-[12px] text-outline">담당: 김정인 영양사</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                      "안녕하세요! 경로식당 배식은 <strong>월~금 오전 11:30부터 오후 13:00까지</strong> 1층 식당에서 자율배식으로 운영됩니다. 만 60세 이상 주민등록증을 지참하신 지역 어르신 누구나 당일 식권(자부담 3,500원 / 기초수급자 어르신 무료) 발권 후 바로 따뜻한 식사가 가능합니다."
+                    </p>
+</div>
+</div>
+</div>
+<!-- Q&A Item 2 -->
+<div class="qa-item rounded-xl bg-surface-container-low overflow-hidden transition-all">
+<button class="qa-toggle w-full p-space-md text-left flex items-start justify-between gap-2" type="button">
+<div class="flex items-start gap-2">
+<span class="w-6 h-6 rounded-md bg-secondary text-on-secondary font-bold text-center text-[13px] leading-6 flex-shrink-0">Q</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">셔틀버스 대치역 정류장 탑승 위치와 운행 시간표가 궁금합니다.</span>
+</div>
+<span class="material-symbols-outlined qa-icon text-on-surface-variant transition-transform duration-300">expand_more</span>
+</button>
+<div class="qa-content px-space-md pb-space-md pt-0 text-on-surface-variant space-y-2 hidden">
+<div class="p-3 rounded-lg bg-surface-container-lowest space-y-1.5">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-[11px] font-bold">
+<span class="material-symbols-outlined text-[13px]">verified</span> 운행관리팀 공인 답변
+                      </span>
+<span class="text-[12px] text-outline">담당: 박상훈 주임</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                      "대치역 정류장은 <strong>지하철 3호선 대치역 7번 출구 앞 시내버스 정류소 뒤편 복지관 전용 푯말</strong>에서 매시간 25분에 정차합니다. 오전 9시 25분 첫차부터 오후 17시 25분 막차까지 총 8회 순환 운행 중이니 안심하고 이용해주세요."
+                    </p>
+</div>
+</div>
+</div>
+<!-- Q&A Item 3 -->
+<div class="qa-item rounded-xl bg-surface-container-low overflow-hidden transition-all">
+<button class="qa-toggle w-full p-space-md text-left flex items-start justify-between gap-2" type="button">
+<div class="flex items-start gap-2">
+<span class="w-6 h-6 rounded-md bg-tertiary text-on-tertiary font-bold text-center text-[13px] leading-6 flex-shrink-0">Q</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">주말에 동호회 모임으로 3층 다목적실 대관이 가능한가요?</span>
+</div>
+<span class="material-symbols-outlined qa-icon text-on-surface-variant transition-transform duration-300">expand_more</span>
+</button>
+<div class="qa-content px-space-md pb-space-md pt-0 text-on-surface-variant space-y-2 hidden">
+<div class="p-3 rounded-lg bg-surface-container-lowest space-y-1.5">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[11px] font-bold">
+<span class="material-symbols-outlined text-[13px]">verified</span> 시설운영과 공인 답변
+                      </span>
+<span class="text-[12px] text-outline">담당: 이수경 팀장</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                      "네, 매주 토요일 오전 9시~오후 5시 사이 주민 자치 모임 및 비영리 동아리를 위해 개방하고 있습니다. 홈페이지 [시설 안내 및 대관] 탭에서 이용일 7일 전 사전 접수해주시면 승인 후 이용 가능합니다."
+                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Community Boards & Neighborhood Talent Sharing Links -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">동네 소통 &amp; 재능나눔</h3>
+<span class="font-label-sm text-label-sm text-outline">오늘 새 소식 8건</span>
+</div>
+<div class="space-y-space-sm">
+<a class="group p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between" href="#">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">campaign</span>
+</div>
+<div>
+<span class="block font-label-md text-label-md text-on-surface font-bold">2월 복지관 월간 소식통</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">봄맞이 원예교실·바자회 일정 안내</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]">chevron_right</span>
+</a>
+<a class="group p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between" href="#">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">handshake</span>
+</div>
+<div>
+<span class="block font-label-md text-label-md text-on-surface font-bold">주민 재능나눔 게시판</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">어르신 장기 친구·뜨개질 강사 매칭</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-secondary transition-colors text-[20px]">chevron_right</span>
+</a>
+<a class="group p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between" href="#">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">volunteer_activism</span>
+</div>
+<div>
+<span class="block font-label-md text-label-md text-on-surface font-bold">우리 동네 마음 온기 나눔터</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">거동 불편 이웃 도시락 배달 봉사자 모집</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-tertiary transition-colors text-[20px]">chevron_right</span>
+</a>
+</div>
+<!-- Warm Neighborhood Banner -->
+<div class="p-space-md rounded-xl bg-gradient-to-r from-primary/10 via-tertiary/10 to-transparent flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[28px]">eco</span>
+<p class="font-label-sm text-label-sm text-on-surface leading-tight">
+                올라운드는 이웃 간의 따뜻한 연결과 건강한 돌봄 공동체를 지향합니다.
+              </p>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</section>
+<!-- Write Review Modal Floating Trigger Sheet (Script Driven) -->
+<script>
+    // Tab Filter Interaction
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        filterTabs.forEach(t => {
+          t.classList.remove('bg-on-background', 'text-on-primary', 'font-bold');
+          t.classList.add('bg-surface-container-high', 'text-on-surface-variant', 'font-medium');
+        });
+        tab.classList.remove('bg-surface-container-high', 'text-on-surface-variant', 'font-medium');
+        tab.classList.add('bg-on-background', 'text-on-primary', 'font-bold');
+      });
+    });
+
+    // Accordion Toggle
+    const qaItems = document.querySelectorAll('.qa-item');
+    qaItems.forEach(item => {
+      const toggle = item.querySelector('.qa-toggle');
+      const content = item.querySelector('.qa-content');
+      const icon = item.querySelector('.qa-icon');
+
+      toggle.addEventListener('click', () => {
+        const isHidden = content.classList.contains('hidden');
+        if (isHidden) {
+          content.classList.remove('hidden');
+          icon.textContent = 'expand_less';
+        } else {
+          content.classList.add('hidden');
+          icon.textContent = 'expand_more';
+        }
+      });
+    });
+
+    // Helpful Button Micro-Interaction
+    const helpfulBtns = document.querySelectorAll('.helpful-btn');
+    helpfulBtns.forEach(btn => {
+      let isClicked = false;
+      btn.addEventListener('click', () => {
+        const countSpan = btn.querySelector('.helpful-count');
+        let count = parseInt(countSpan.textContent, 10);
+        if (!isClicked) {
+          count += 1;
+          isClicked = true;
+          btn.classList.add('bg-primary', 'text-on-primary');
+          btn.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+          btn.querySelector('.material-symbols-outlined').classList.add('text-on-primary');
+          countSpan.classList.add('text-on-primary');
+        } else {
+          count -= 1;
+          isClicked = false;
+          btn.classList.remove('bg-primary', 'text-on-primary');
+          btn.classList.add('bg-surface-container-lowest', 'text-on-surface');
+          btn.querySelector('.material-symbols-outlined').classList.remove('text-on-primary');
+          countSpan.classList.remove('text-on-primary');
+        }
+        countSpan.textContent = count;
+      });
+    });
+
+    // Senior Large Font Mode Toggle
+    const seniorFontToggle = document.getElementById('toggleSeniorFontSize');
+    let isLargeFont = false;
+    seniorFontToggle.addEventListener('click', () => {
+      const reviewTexts = document.querySelectorAll('.review-body-text');
+      isLargeFont = !isLargeFont;
+      reviewTexts.forEach(p => {
+        if (isLargeFont) {
+          p.classList.remove('text-body-lg');
+          p.classList.add('text-body-xl', 'font-semibold', 'leading-loose');
+        } else {
+          p.classList.remove('text-body-xl', 'font-semibold', 'leading-loose');
+          p.classList.add('text-body-lg');
+        }
+      });
+      seniorFontToggle.innerHTML = isLargeFont
+        ? `<span class="material-symbols-outlined text-[16px]">check_circle</span> 기본 글씨 크기로`
+        : `<span class="material-symbols-outlined text-[16px]">format_size</span> 어르신 큰 글씨 모드`;
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl border-t-0 shadow-[0_-1px_6px_rgba(0,0,0,0.02)]"><div class="max-w-[1360px] mx-auto px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop mb-space-lg"><div class="space-y-space-sm"><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">volunteer_activism</span></div><span class="font-headline-sm text-headline-sm text-on-surface">올라운드</span></div><p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">우리 동네 복지관과 주민을 따뜻하게 연결하는 맞춤형 통합 복지 플랫폼입니다.</p><div class="pt-2"><span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-medium"><span class="material-symbols-outlined text-[16px]">verified</span> 보건복지부 복지넷 데이터 연계 서비스</span></div></div><div class="space-y-space-xs"><h4 class="font-label-md text-label-md text-on-surface font-semibold mb-2">바로가기</h4><ul class="space-y-1 font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="explore-centers" href="home.html">인근 종합사회복지관 지도</a></li><li><a class="hover:text-primary transition-colors" data-path="program-directory" href="program.html">시니어·청소년 평생학습</a></li><li><a class="hover:text-primary transition-colors" data-path="facility-rental" href="center.html">다목적실·체육관 대관 현황</a></li><li><a class="hover:text-primary transition-colors" data-path="community-reviews" href="reviews.html">동네 주민 실이용 담소방</a></li></ul></div><div class="space-y-space-xs"><h4 class="font-label-md text-label-md text-on-surface font-semibold mb-2">복지 상담 &amp; 헬프데스크</h4><p class="font-headline-sm text-headline-sm text-primary font-bold">1577-0000</p><p class="font-label-sm text-label-sm text-on-surface-variant">평일 09:00 ~ 18:00 (점심시간 12:00 ~ 13:00)<br/>긴급 복지콜센터: 국번없이 129</p><div class="pt-2"><button class="px-3 py-1.5 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm hover:opacity-90 transition-opacity" type="button">원클릭 어르신 전화상담 신청</button></div></div><div class="space-y-space-xs"><h4 class="font-label-md text-label-md text-on-surface font-semibold mb-2">유관 공공기관</h4><ul class="space-y-1 font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-secondary transition-colors flex items-center justify-between" href="#">보건복지부 <span class="material-symbols-outlined text-[16px]">open_in_new</span></a></li><li><a class="hover:text-secondary transition-colors flex items-center justify-between" href="#">복지로 (Bokjiro) <span class="material-symbols-outlined text-[16px]">open_in_new</span></a></li><li><a class="hover:text-secondary transition-colors flex items-center justify-between" href="#">한국사회복지관협회 <span class="material-symbols-outlined text-[16px]">open_in_new</span></a></li><li><a class="hover:text-secondary transition-colors flex items-center justify-between" href="#">서울시 120 다산콜재단 <span class="material-symbols-outlined text-[16px]">open_in_new</span></a></li></ul></div></div><div class="pt-space-md border-t border-surface-container-highest flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-label-sm text-label-sm"><div class="flex items-center gap-space-md"><span>© 2025 All-Round Welfare Community. All rights reserved.</span><a class="hover:underline" href="#">이용약관</a><a class="hover:underline font-bold text-on-surface" href="#">개인정보처리방침</a><a class="hover:underline" href="#">이메일무단수집거부</a></div><div class="flex items-center gap-space-xs text-outline"><span class="material-symbols-outlined text-[16px]">diversity_1</span><span>더불어 살아가는 따뜻한 이웃</span></div></div></div></footer></body></html>

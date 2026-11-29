@@ -1,0 +1,32 @@
+<title>올라운드 복지관</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap">
+<style>
+/* Layout: 좁은 단일 열 목차. 화면 4개로 가는 큰 링크 목록. */
+:root{--bg:#fff8f5;--fg:#1f1b17;--muted:#5a413b;--accent:#ad2b09;--card:#ffffff;--line:#e2bfb7;--teal:#006a61;
+--font:"Noto Sans KR",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1512;--fg:#f4e9e3;--muted:#cdb4ab;--accent:#ffb4a2;--card:#27201c;--line:#4a3a34;--teal:#6bd8cb;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1512;--fg:#f4e9e3;--muted:#cdb4ab;--accent:#ffb4a2;--card:#27201c;--line:#4a3a34;--teal:#6bd8cb;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);padding-block:40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+h1{font-size:1.75rem;line-height:1.3;margin:0;color:var(--accent);text-wrap:balance}
+p{margin:0;color:var(--muted);line-height:1.6;font-size:1rem}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+a.page{display:flex;flex-direction:column;gap:4px;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--fg);text-decoration:none;min-width:0}
+a.page:hover,a.page:focus-visible{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}
+a.page b{font-size:1.1rem}
+a.page span{color:var(--muted);font-size:.9rem}
+small{color:var(--muted);font-size:.8rem}
+</style>
+<main>
+<div><small>Stitch 디자인 · PC 화면 4개</small>
+<h1>올라운드 우리 동네 복지관</h1></div>
+<p>복지관 찾기, 시설 안내, 프로그램 신청, 이용 후기까지 한 곳에서 보는 사이트입니다. 아래 화면을 눌러 살펴보세요.</p>
+<ul>
+<li><a class="page" href="home.html"><b>홈 · 내 주변 복지관 탐색</b><span>지도와 복지관 목록, 분야별 찾기</span></a></li>
+<li><a class="page" href="center.html"><b>복지관 상세 및 시설 안내</b><span>역삼종합사회복지관 층별 시설, 운영 시간</span></a></li>
+<li><a class="page" href="program.html"><b>프로그램 탐색 및 신청</b><span>스마트폰·키오스크 교실 커리큘럼과 신청</span></a></li>
+<li><a class="page" href="reviews.html"><b>이용자 리뷰 및 커뮤니티</b><span>평점, 사진 후기, 질문과 답변</span></a></li>
+</ul>
+<small>화면 속 이름과 후기는 Stitch가 만든 예시 내용입니다.</small>
+</main>
